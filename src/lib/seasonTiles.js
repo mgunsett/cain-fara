@@ -21,7 +21,7 @@ const BY_POSITION = {
   ],
   DEF: (s) => [
     { label: 'Goles', value: s.goles },
-    { label: 'Asistencias', value: s.asistencias },
+    { label: 'Min. jugados', value: minutes(s.minutos) },
     { label: 'Duelos ganados', value: ratio(s.duelosG, s.duelos) },
     { label: 'Intercepciones', value: s.intercepciones },
     { label: 'Precisión pase', value: pct(s.precisionPases) },
